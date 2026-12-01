@@ -1,7 +1,7 @@
 import { apply as applyPiAi, inject } from '@deepseek-ai/dsh-llm-pi-ai';
 import { createCatalog, KEY, TTL } from './catalog.mjs';
 
-export const name = 'mausbot-magpie';
+export const name = 'dsh-magpie';
 export { inject };
 
 export async function apply(ctx) {
